@@ -133,15 +133,6 @@ The smart contracts were tested using Remix IDE to verify gift creation, ownersh
 - Frontend development
 - UI/UX design
 
-## 👨‍💻 Author
-
-**NirupamSai Gollapudi**
-
-Computer Science Engineering Graduate
-
-[![GitHub](https://img.shields.io/badge/GitHub-NIRUPAM999-181717?style=for-the-badge&logo=github)](https://github.com/NIRUPAM999)
-
----
 
 *GIFTOPIA — Redefining digital gifting through blockchain technology.*
 
